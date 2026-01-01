@@ -1,0 +1,5 @@
+{
+  "name": "Erawan National Park Real-time Dashboard",
+  "description": "A real-time situation dashboard for tourists at Erawan National Park, providing live updates on waterfall capacity, camping zones, and safety information.",
+  "requestFramePermissions": []
+}
